@@ -1,0 +1,30 @@
+{
+  "name": "@gdc/clerk-angular",
+  "version": "0.0.1",
+  "description": "Angular components and services for Clerk authentication",
+  "peerDependencies": {
+    "@angular/common": ">=17.3.0",
+    "@angular/core": ">=17.3.0",
+    "@angular/router": ">=17.3.0",
+    "@clerk/clerk-js": ">=5.0.0",
+    "@clerk/types": ">=4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@angular/core": {
+      "optional": false
+    },
+    "@angular/common": {
+      "optional": false
+    },
+    "@angular/router": {
+      "optional": false
+    }
+  },
+  "dependencies": {
+    "tslib": "^2.3.0"
+  },
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
